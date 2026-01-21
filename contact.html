@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>L'Éclat Rose | Guest Relations</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<header class="atelier-fade-header">
+    <div class="header-inner">
+        <span class="est-text">EST. 2026</span>
+        <h1 class="brand-title">L’ÉCLAT ROSE</h1>
+        <p class="brand-subtitle">Artisan Patisserie • Atelier</p>
+    </div>
+</header>
+
+<nav class="navbar navbar-expand-lg floating-nav">
+    <div class="container nav-container">
+        <div class="nav-left">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="fa-solid fa-cookie-bite"></i>
+            </a>
+        </div>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse nav-right" id="mainNav">
+            <ul class="navbar-nav me-auto gap-lg-2">
+                <li class="nav-item"><a class="nav-link active" href="index.html"><i
+                            class="fa-solid fa-house me-1"></i>Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="products.html"><i
+                            class="fa-solid fa-bag-shopping me-1"></i>The Collection</a></li>
+                <li class="nav-item"><a class="nav-link" href="login.html"><i
+                            class="fa-solid fa-right-to-bracket me-1"></i>Sign In</a></li>
+                <li class="nav-item"><a class="nav-link" href="signup.html"><i
+                            class="fa-solid fa-user-plus me-1"></i>Join us</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html"><i
+                            class="fa-solid fa-envelope me-1"></i>Guest Relations</a></li>
+            </ul>
+
+            <div class="ms-lg-3 mt-3 mt-lg-0">
+                <div class="pill">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    Your Atelier Bag <span id="cartBadge" class="cart-badge">0</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<main class="container my-5">
+    <div class="row g-5">
+
+        <section class="col-lg-8">
+            <div class="card-soft p-4 p-md-5 editorial-box animate-fade-in">
+                <div class="mb-5">
+                    <h2 class="section-title">Inquire with our Atelier</h2>
+                    <p class="text-muted small mt-3">Whether for a private event or a simple craving, our chefs are
+                        at your service.</p>
+                </div>
+
+                <form id="contactForm" novalidate>
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <label class="form-label small text-gold text-uppercase fw-bold">Guest Name</label>
+                            <input id="cName" type="text" class="form-control premium-input"
+                                placeholder="Enter your name" required>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label small text-gold text-uppercase fw-bold">Email</label>
+                            <input id="cEmail" type="email" class="form-control premium-input"
+                                placeholder="name@Gmail.com" required>
+                        </div>
+
+                        <div class="col-12 mt-4">
+                            <label class="form-label small text-gold text-uppercase fw-bold">Nature of
+                                Inquiry</label>
+                            <textarea id="cMessage" class="form-control premium-input" rows="6"
+                                placeholder="How may we assist you today?" required></textarea>
+                        </div>
+
+                        <div class="col-12 mt-4 text-end">
+                            <button class="btn btn-premium px-5 py-3" type="submit">
+                                <i class="fa-solid fa-paper-plane me-2"></i> Share with L’Éclat
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <aside class="col-lg-4">
+            <div class="sticky-top" style="top: 100px; z-index: 10;">
+
+                <div class="hours-card mb-4 shadow-lg">
+                    <h4 class="social-invite-title">Service Hours</h4>
+                    <div class="d-flex justify-content-between mb-3">
+                        <span>Saturday — Thursday</span>
+                        <span class="text-gold fw-bold">09:00 — 10:00</span>
+                    </div>
+                    <div class="d-flex justify-content-between border-top border-secondary pt-3">
+                        <span>Friday</span>
+                        <span class="text-gold fw-bold">2:00 — 11:00</span>
+                    </div>
+                </div>
+
+                <div class="editorial-box p-4 text-center">
+                    <h6 class="text-gold text-uppercase small fw-bold mb-3" style="letter-spacing: 2px;">Discover
+                        our World</h6>
+                    <div class="d-flex justify-content-center gap-3 mb-4">
+                        <a href="#" class="social-circle-link"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="social-circle-link"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="mailto:hello@leclatrose.com" class="social-circle-link"><i
+                                class="fa-solid fa-envelope"></i></a>
+                    </div>
+                    <p class="extra-small text-muted italic mb-0">"The rose gallery, where pastry meets art."</p>
+                </div>
+            </div>
+        </aside>
+
+    </div>
+</main>
+<section class="container mb-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8 text-center">
+            <div class="crew-footer-wrapper">
+                <img src="images/crew.png" alt="Our Atelier Crew" class="crew-footer-img">
+                <div class="crew-footer-overlay">
+                    <p class="mb-0">Crafted with Heart by the L'Éclat Team</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<footer class="atelier-dark-footer">
+    <div class="container">
+        <div class="footer-content-split">
+            <div class="footer-brand-thin">
+                <span class="brand-name">L’ÉCLAT ROSE</span>
+                <span class="brand-divider">|</span>
+                <span class="brand-tagline">Artisan Patisserie</span>
+            </div>
+
+            <div class="footer-copy-thin">
+                <p class="mb-0">© 2026. Crafted with French tradition & Yemeni soul.</p>
+            </div>
+        </div>
+    </div>
+</footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/contact.js"></script>
+</body>
+
+</html>

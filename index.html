@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>L'Éclat Rose | الرئيسية</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="atelier-fade-header">
+        <div class="header-inner">
+            <span class="est-text">EST. 2026</span>
+            <h1 class="brand-title">L’ÉCLAT ROSE</h1>
+            <p class="brand-subtitle">Artisan Patisserie • Atelier</p>
+        </div>
+    </header>
+
+    <nav class="navbar navbar-expand-lg floating-nav">
+        <div class="container-fluid nav-container">
+            <div class="nav-left">
+                <a class="navbar-brand fw-bold" href="index.html">
+                    <i class="fa-solid fa-cookie-bite"></i>
+                </a>
+            </div>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse nav-right" id="mainNav">
+                <ul class="navbar-nav ms-auto gap-lg-2">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">
+                            <i class="fa-solid fa-house me-1"></i> Home
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">
+                            <i class="fa-solid fa-bag-shopping me-1"></i> The Collection
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">
+                            <i class="fa-solid fa-right-to-bracket me-1"></i> Sign in
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="signup.html">
+                            <i class="fa-solid fa-user-plus me-1"></i> Join us
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">
+                            <i class="fa-solid fa-envelope me-1"></i> Guest Relations
+                        </a>
+                    </li>
+                </ul>
+
+                <div class="ms-lg-3 mt-3 mt-lg-0">
+                    <div class="pill">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        Your Atelier Bag <span id="cartBadge" class="cart-badge">0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="hero-header-wrap">
+        <div class="container py-3">
+            <div class="hero-card shadow-lg animate-fade-in">
+                <div class="row align-items-center g-0">
+                    <div class="col-lg-7 p-4 p-md-5 d-flex flex-column justify-content-between"
+                        style="min-height: 400px;">
+
+                        <div class="top-content">
+                            <span class="atelier-badge mb-3">NEW ARRIVAL | جديد اليوم</span>
+                            <h2 class="display-5 fw-bold thin-title">
+                                Pastries Sculpted <br>by <span class="glow-text">Passion</span>
+                            </h2>
+                        </div>
+
+                        <div class="d-flex flex-wrap gap-2 gap-md-3 mt-auto">
+                            <button class="btn btn-premium px-4 py-2" data-ajax-modal data-title="عن L’Éclat Rose"
+                                data-url="modal-about.html">
+                                <i class="fa-regular fa-circle-question ms-2"></i> About Us
+                            </button>
+
+                            <button class="btn btn-premium px-4 py-2 " style="color: aquamarine;" data-ajax-modal
+                                data-title="العروض الخاصة" data-url="modal-offer.html">
+                                <i class="fa-solid fa-gift ms-2"></i> For you
+                            </button>
+
+                            <a class="btn btn-premium px-4 py-2" href="products.html">
+                                <i class="fa-solid fa-bag-shopping ms-2"></i> Explore
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class=" col-lg-5 d-none d-lg-block text-center">
+                        <img src="images/Elegantbakery.png" class="img-fluid floating-anim p-4" alt="Pastry Display"
+                            style="max-height: 350px;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="container my-5">
+        <div class="row g-5">
+
+            <div class="col-lg-8">
+
+                <section class="mb-5">
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+                        <h3 class="atelier-section-title m-0">
+                            Signature Delights<span class="dot"></span>
+                        </h3>
+                        <a href="products.html" class="text-view small fw-bold">
+                            View All <i class="fa-solid fa-arrow-left"></i>
+                        </a>
+                    </div>
+
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="product-card h-100">
+                                <div class="img-zoom-container">
+                                    <img src="images/mac2.png" class="product-img-v2" alt="Macaron">
+                                </div>
+                                <div class="product-details p-3">
+                                    <h5 class="fw-bold mb-1">Parisian Macaron Box</h5>
+                                    <p class="text-muted small">Mixed flavors of rose, pistachio, and vanilla.</p>
+                                    <div class="d-flex justify-content-between align-items-center mt-3">
+                                        <button class="btn btn-premium-sm btn-add-cart" data-product="ماكارون">
+                                            <i class="fa-solid fa-plus ms-1"></i> Add
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="product-card h-100">
+                                <div class="img-zoom-container">
+                                    <img src="images/tarts.png" class="product-img-v2" alt="Berry Tart">
+                                </div>
+                                <div class="product-details p-3">
+                                    <h5 class="fw-bold mb-1">The Atelier Quatre Collection</h5>
+                                    <p class="text-muted small">A symphony of artisanal mastery.</p>
+                                    <div class="d-flex justify-content-between align-items-center mt-3">
+                                        <button class="btn btn-premium-sm btn-add-cart" data-product="تارت التوت">
+                                            <i class="fa-solid fa-plus ms-1"></i> Add
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="atelier-story-pop py-6">
+                    <div class="row g-0 align-items-center">
+
+                        <div class="col-lg-5 position-relative">
+                            <div class="image-reveal-wrapper">
+                                <img src="images/chde.png" class="img-editorial" alt="The Atelier">
+                                <div class="est-seal">
+                                    <span>EST</span>
+                                    <strong>2026</strong>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-7">
+                            <div class="story-pop-card">
+                                <h6 class="arabic-label">قصتنا | OUR NARRATIVE</h6>
+
+                                <h2 class="editorial-header">
+                                    The Secret Behind <br>
+                                    <span class="shimmer-text">The Perfect Glow</span>
+                                </h2>
+
+                                <div class="story-inner-text">
+                                    <p class="lead-text">
+                                        L’Éclat Rose began with a single obsession: the pursuit of the perfect fold.
+                                    </p>
+                                    <p>
+                                        In our cream-walled atelier, time is our most precious ingredient.
+                                        While the world rushes, we wait. We wait for the butter to breathe,
+                                        for the dough to rise in silence, and for that fleeting moment
+                                        where heat turns sugar into a golden masterpiece.
+                                    </p>
+                                    <p>
+                                        We don't just bake; we capture light. Every signature box
+                                        is a vessel for our passion, designed to offer you more
+                                        than a taste—an experience of pure, radiant silk.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+            </div>
+
+            <aside class="col-lg-4">
+                <div class="aside-sticky-wrap">
+
+                    <div class="editorial-card-creamy p-4 shadow-sm">
+                        <h4 class="atelier-section-title mb-4">The Art of Giving<span class="gold-dot"></span></h4>
+
+                        <div class="philo-item mb-4">
+                            <div class="d-flex gap-3 align-items-center">
+                                <div class="icon-circle-atelier"><i class="fa-solid fa-gift"></i></div>
+                                <div>
+                                    <h6 class="atelier-item-title mb-0">Exquisite Packaging</h6>
+                                    <p class="atelier-item-desc mb-0">Wrapped in signature rose boxes & silk.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="philo-item mb-4">
+                            <div class="d-flex gap-3 align-items-center">
+                                <div class="icon-circle-atelier"><i class="fa-solid fa-hand-holding-heart"></i>
+                                </div>
+                                <div>
+                                    <h6 class="atelier-item-title mb-0">White-Glove Delivery</h6>
+                                    <p class="atelier-item-desc mb-0">Handled with precision temperature control.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="philo-item mb-4">
+                            <div class="d-flex gap-3 align-items-center">
+                                <div class="icon-circle-atelier"><i class="fa-solid fa-wand-sparkles"></i></div>
+                                <div>
+                                    <h6 class="atelier-item-title mb-0">Artisan Crafting</h6>
+                                    <p class="atelier-item-desc mb-0">Baked daily in small batches for perfection.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <hr class="atelier-hr my-4">
+
+                        <a class="btn btn-atelier-burgundy w-100 py-3" href="contact.html">
+                            Custom Order Enquiry <i class="fa-solid fa-chevron-right ms-2 small"></i>
+                        </a>
+                    </div>
+
+                    <div class="quote-card-soft mt-4 p-4 text-center">
+                        <p class="atelier-quote mb-0">
+                            "Baking is a science, but presentation is an art form."
+                        </p>
+                    </div>
+
+                </div>
+            </aside>
+
+        </div>
+    </main>
+
+    <div class="hero-slider">
+        <div class="slider-track">
+
+            <div class="slide">
+                <img class="slide-img" src="images/bakery2.png" alt="">
+            </div>
+
+            <div class="slide">
+                <img class="slide-img" src="images/bakeryinside.png" alt="">
+                <div class="slider-caption">A luxury pastry experience</div>
+            </div>
+
+            <div class="slide">
+                <img class="slide-img" src="images/chef3.png" alt="">
+                <div class="slider-caption">Elegant, fresh, and refined</div>
+            </div>
+
+        </div>
+    </div>
+
+    <br>
+
+    <footer class="atelier-dark-footer">
+        <div class="container">
+            <div class="footer-content-split">
+                <div class="footer-brand-thin">
+                    <span class="brand-name">L’ÉCLAT ROSE</span>
+                    <span class="brand-divider">|</span>
+                    <span class="brand-tagline">Artisan Patisserie</span>
+                </div>
+
+                <div class="footer-copy-thin">
+                    <p class="mb-0">© 2026. Crafted with French tradition & Yemeni soul.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="ajaxModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content card-soft">
+                <div class="modal-header border-0">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/products.js"></script>
+
+</body>
+
+</html>
